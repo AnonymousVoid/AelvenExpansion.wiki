@@ -12,6 +12,5 @@ This is a mod about adding magical features which aim to be creative, entertaini
 
 ## Related Links
 
-Modrinth - https://modrinth.com/mod/aelven-expansion
-
-CurseForge - https://curseforge.com/minecraft/mc-mods/aelven-expansion
+- [Modrinth](https://modrinth.com/mod/aelven-expansion)
+- [CurseForge](https://curseforge.com/minecraft/mc-mods/aelven-expansion)

@@ -7,7 +7,7 @@ This is a mod about adding magical features which aim to be creative, entertaini
 Specific to:
 - [Aelfheim]()
 - [Chalk Peaks]()
-- [Silverblood Rise]
+- [Silverblood Rise]()
 - [Peachgrove Swamp]()
 And [misc features]() (just additions to vanilla)
 

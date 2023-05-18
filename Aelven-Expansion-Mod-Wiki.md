@@ -5,11 +5,11 @@ This is a mod about adding magical features which aim to be creative, entertaini
 
 ## Features 
 Specific to:
-- [Aelfheim](https://github.com/AnonymousVoid/AelvenExpansion/wiki/Aelfheim)
-- [Chalk Peaks]()
-- [Silverblood Rise]()
-- [Peachgrove Swamp]()
-- [And vanilla additions]()
+- [Aelfheim](https://github.com/AnonymousVoid/AelvenExpansion/wiki/Aelfheim-Features)
+- [Chalk Peaks](https://github.com/AnonymousVoid/AelvenExpansion/wiki/Chalk-Peaks-Features)
+- [Silverblood Rise](https://github.com/AnonymousVoid/AelvenExpansion/wiki/Silverblood-Rise-Features)
+- [Peachgrove Swamp](https://github.com/AnonymousVoid/AelvenExpansion/wiki/Peachgrove-Swamp-Features)
+- [And vanilla additions](https://github.com/AnonymousVoid/AelvenExpansion/wiki/Vanilla-Additions)
 
 
 ## Related Links
